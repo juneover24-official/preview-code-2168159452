@@ -1,0 +1,79 @@
+{
+  "qq_number": "2168159452",
+  "group_number": "2160067191",
+  "updated_at": "2026-04-22T16:19:21.450226",
+  "skins": [
+    {
+      "name": "苹果/江野",
+      "file": "苹果江野.bds",
+      "thumb": "苹果江野.bds_py_26_default_thumb.png",
+      "full": "苹果江野.bds_py_26_default.png"
+    },
+    {
+      "name": "烧烤｜江野",
+      "file": "烧烤.bds",
+      "thumb": "烧烤.bds_py_26_light_thumb.png",
+      "full": "烧烤.bds_py_26_light.png"
+    },
+    {
+      "name": "- 暮光之祷｜江野",
+      "file": "暮光之祷闷闷音效.bds",
+      "thumb": "暮光之祷闷闷音效.bds_py_26_light_thumb.png",
+      "full": "暮光之祷闷闷音效.bds_py_26_light.png"
+    },
+    {
+      "name": "- 暮光之祷｜江野",
+      "file": "-暮光之祷脆脆音效.bds",
+      "thumb": "-暮光之祷脆脆音效.bds_py_26_light_thumb.png",
+      "full": "-暮光之祷脆脆音效.bds_py_26_light.png"
+    },
+    {
+      "name": "雪域卓玛｜江野",
+      "file": "雪域卓玛.bds",
+      "thumb": "雪域卓玛.bds_py_26_light_thumb.png",
+      "full": "雪域卓玛.bds_py_26_light.png"
+    },
+    {
+      "name": "骨骸圣祭｜江野",
+      "file": "骨骸圣祭白.bds",
+      "thumb": "骨骸圣祭白.bds_py_26_light_thumb.png",
+      "full": "骨骸圣祭白.bds_py_26_light.png"
+    },
+    {
+      "name": "烧烤｜江野",
+      "file": "烧烤闷闷.bds",
+      "thumb": "烧烤闷闷.bds_py_26_light_thumb.png",
+      "full": "烧烤闷闷.bds_py_26_light.png"
+    },
+    {
+      "name": "田园风｜江野",
+      "file": "田园女孩闷闷江野.bds",
+      "thumb": "田园女孩闷闷江野.bds_py_26_light_thumb.png",
+      "full": "田园女孩闷闷江野.bds_py_26_light.png"
+    },
+    {
+      "name": "炸鸡｜江野",
+      "file": "炸鸡脆脆.bdi",
+      "thumb": "炸鸡脆脆.bdi_py_26_light_thumb.png",
+      "full": "炸鸡脆脆.bdi_py_26_light.png"
+    },
+    {
+      "name": "烧烤",
+      "file": "烧烤闷闷.bdi",
+      "thumb": "烧烤闷闷.bdi_py_26_light_thumb.png",
+      "full": "烧烤闷闷.bdi_py_26_light.png"
+    },
+    {
+      "name": "烧烤",
+      "file": "烧烤.bdi",
+      "thumb": "烧烤.bdi_py_26_light_thumb.png",
+      "full": "烧烤.bdi_py_26_light.png"
+    },
+    {
+      "name": "雪域卓玛｜江野",
+      "file": "雪域卓玛.bdi",
+      "thumb": "雪域卓玛.bdi_py_26_light_thumb.png",
+      "full": "雪域卓玛.bdi_py_26_light.png"
+    }
+  ]
+}
