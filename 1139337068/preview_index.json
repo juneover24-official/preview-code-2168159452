@@ -1,7 +1,7 @@
 {
   "qq_number": "2168159452",
   "group_number": "1139337068",
-  "updated_at": "2026-12-30T00:39:14+00:00",
+  "updated_at": "2026-12-30T06:44:40+00:00",
   "skins": [
     {
       "name": "猕猴桃",
@@ -30,6 +30,13 @@
       "thumb": "猕猴桃二.bdi_py_26_light_thumb.png",
       "full": "猕猴桃二.bdi_py_26_light_thumb.png",
       "file_id": "ee8ad2c27e1d8178418a60e7603ed5b3"
+    },
+    {
+      "name": "猕猴桃",
+      "file": "猕猴桃二大动效.bds",
+      "thumb": "猕猴桃二大动效.bds_py_26_light_thumb.png",
+      "full": "猕猴桃二大动效.bds_py_26_light_thumb.png",
+      "file_id": "b8bbc238b07acb565180b4f0fce96a07"
     }
   ]
 }
